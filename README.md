@@ -87,6 +87,7 @@ application for the Graphite Real-time graphing engine.
 * [ng2 Admin](https://github.com/akveo/ng2-admin) - Solid Angular2 admin dashboard, based on [Angular2 Webpack Starter](https://github.com/AngularClass/angular2-webpack-starter)
 * [KubeStellar Console](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes dashboard with 150+ real-time monitoring cards and CNCF integrations.
 * [OpenChainBench](https://openchainbench.com) - Public dashboards for blockchain RPC provider benchmarks. Multi-region Prometheus scraping with a Next.js front-end, all data and methodology exposed.
+* [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted dashboard for website availability, response times, and TLS and domain expiry, with public status pages.
 
 # Contribution Guidelines
 
