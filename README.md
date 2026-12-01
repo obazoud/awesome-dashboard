@@ -48,6 +48,7 @@ See [Contribution Guidelines](#contribution-guidelines)
 * [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - One page for your whole home lab & AI rig — GPU (any vendor), tokens/sec, power cost by the hour, uptime, training runs, containers, disks. No agents, no separate metrics stack, no cloud.
 * [GitVitals](https://github.com/turpentieqe/gitvitals) - Zero-dependency CLI that turns any Git repo into a self-contained, offline HTML dashboard with a health score, bus factor, code hotspots and activity charts.
 * [Klar](https://github.com/klar-run/klar) - React chart components drawn in plain SVG and 12 example dashboards, in light and dark, installable with npm or the shadcn CLI.
+* [Dashledge](https://github.com/dgruhin-hrizn/dashledge) - Live, sandboxed widgets for the Mac desktop and the CORSAIR XENEON EDGE touchscreen: system stats, calendar, mail, music, and homelab servers like Unraid and Proxmox. Free and open source.
 
 ## Graphite
 
