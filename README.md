@@ -48,6 +48,7 @@ See [Contribution Guidelines](#contribution-guidelines)
 * [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - One page for your whole home lab & AI rig — GPU (any vendor), tokens/sec, power cost by the hour, uptime, training runs, containers, disks. No agents, no separate metrics stack, no cloud.
 * [GitVitals](https://github.com/turpentieqe/gitvitals) - Zero-dependency CLI that turns any Git repo into a self-contained, offline HTML dashboard with a health score, bus factor, code hotspots and activity charts.
 * [Klar](https://github.com/klar-run/klar) - React chart components drawn in plain SVG and 12 example dashboards, in light and dark, installable with npm or the shadcn CLI.
+* [Veodyn](https://github.com/veodyn/veodyn-ce) - Open-source, self-hosted analytics and dashboards for transportation agencies: SQL editor, 15 visualization types, a data catalog and connectors for transit and traffic feeds.
 
 ## Graphite
 
