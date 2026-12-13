@@ -49,6 +49,7 @@ See [Contribution Guidelines](#contribution-guidelines)
 * [GitVitals](https://github.com/turpentieqe/gitvitals) - Zero-dependency CLI that turns any Git repo into a self-contained, offline HTML dashboard with a health score, bus factor, code hotspots and activity charts.
 * [Klar](https://github.com/klar-run/klar) - React chart components drawn in plain SVG and 12 example dashboards, in light and dark, installable with npm or the shadcn CLI.
 * [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) - Local, open-source dashboard for your own YouTube channel analytics (overview, traffic, retention, audience, comments), captured from YouTube Studio into SQLite. Unofficial.
+* [Dev Wrapped 2026](https://github.com/Dreamt-Deer-Waking-Fish/dev-wrapped-2026) - Zero-CDN, local-first 2026 Git Year-in-Review dashboard extension for VS Code, Cursor, and Windsurf (52-week commit heatmap, coding rhythm, top languages, and SVG/PNG card export with zero cloud tokens).
 
 ## Graphite
 
