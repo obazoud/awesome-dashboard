@@ -47,6 +47,8 @@ See [Contribution Guidelines](#contribution-guidelines)
 * [Nexus Admin Dashboard](https://github.com/Shashank-VK/nexus-dashboard-template) - Modern Next.js 16 admin dashboard template with dynamic metric widgets, real-time analytics chart, live order streams, system health monitor, and dark glassmorphism UI.
 * [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) - One page for your whole home lab & AI rig — GPU (any vendor), tokens/sec, power cost by the hour, uptime, training runs, containers, disks. No agents, no separate metrics stack, no cloud.
 * [GitVitals](https://github.com/turpentieqe/gitvitals) - Zero-dependency CLI that turns any Git repo into a self-contained, offline HTML dashboard with a health score, bus factor, code hotspots and activity charts.
+* [Klar](https://github.com/klar-run/klar) - React chart components drawn in plain SVG and 12 example dashboards, in light and dark, installable with npm or the shadcn CLI.
+* [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) - Local, open-source dashboard for your own YouTube channel analytics (overview, traffic, retention, audience, comments), captured from YouTube Studio into SQLite. Unofficial.
 * [Wishbar](https://wishbar.app) - Mac menu bar app: type what you want in plain English or your own language, and your own AI (ChatGPT through Codex, or Claude) builds it as a live widget. Paid, with a free 7-day trial.
 
 ## Graphite
