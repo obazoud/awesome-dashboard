@@ -49,6 +49,7 @@ See [Contribution Guidelines](#contribution-guidelines)
 * [GitVitals](https://github.com/turpentieqe/gitvitals) - Zero-dependency CLI that turns any Git repo into a self-contained, offline HTML dashboard with a health score, bus factor, code hotspots and activity charts.
 * [Klar](https://github.com/klar-run/klar) - React chart components drawn in plain SVG and 12 example dashboards, in light and dark, installable with npm or the shadcn CLI.
 * [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) - Local, open-source dashboard for your own YouTube channel analytics (overview, traffic, retention, audience, comments), captured from YouTube Studio into SQLite. Unofficial.
+* [boardify](https://github.com/boommanpro/boardify) - Agent Skill for AI agents (Claude Code, Cursor, Trae) to build React + ECharts dashboards and 16:9 big screens, with 14 delivery gates that must pass in a real browser and locally hosted China maps with drill-down. MIT.
 
 ## Graphite
 
