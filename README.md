@@ -49,6 +49,7 @@ See [Contribution Guidelines](#contribution-guidelines)
 * [GitVitals](https://github.com/turpentieqe/gitvitals) - Zero-dependency CLI that turns any Git repo into a self-contained, offline HTML dashboard with a health score, bus factor, code hotspots and activity charts.
 * [Klar](https://github.com/klar-run/klar) - React chart components drawn in plain SVG and 12 example dashboards, in light and dark, installable with npm or the shadcn CLI.
 * [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) - Local, open-source dashboard for your own YouTube channel analytics (overview, traffic, retention, audience, comments), captured from YouTube Studio into SQLite. Unofficial.
+* [Dekko](https://github.com/Aryan-Techie/phonebox-dekko) - Turns an old phone or tablet into a touch dashboard beside your computer, with apps, music, tasks, meetings, system load and AI coding sessions. Runs on PhoneBox, for macOS, Windows and Linux.
 
 ## Graphite
 
