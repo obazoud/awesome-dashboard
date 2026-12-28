@@ -81,7 +81,7 @@ application for the Graphite Real-time graphing engine.
 * [Uchiwa](https://github.com/sensu/uchiwa) - A simple dashboard for the Sensu monitoring framework.
 
 ## Others
-
+* [Uptime Kuma](https://github.com/louislam/uptime-kuma) - A self-hosted monitoring tool for tracking website uptime and service status.
 * [Canopsis](https://github.com/capensis/canopsis) - Canopsis is an open-source hypervisor whose goal is to aggregate/consolidate information and events.
 * [Countly](https://github.com/countly/countly-server) - An open source, mobile & web analytics dashboard.
 * [Hawtio](http://hawt.io) - A  modular web console for managing your Java stuff.
