@@ -90,6 +90,7 @@ application for the Graphite Real-time graphing engine.
 * [KubeStellar Console](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes dashboard with 150+ real-time monitoring cards and CNCF integrations.
 * [OpenChainBench](https://openchainbench.com) - Public dashboards for blockchain RPC provider benchmarks. Multi-region Prometheus scraping with a Next.js front-end, all data and methodology exposed.
 * [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Self-hosted dashboard for website availability, response times, and TLS and domain expiry, with public status pages.
+* [SlopCodeMonitor](https://slopcodemonitor.ai/) - Public static-analysis benchmark dashboard tracking AST complexity, cognitive ownership, and dependency risk across 7,925 open-source repositories.
 
 # Contribution Guidelines
 
