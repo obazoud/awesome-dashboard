@@ -50,6 +50,7 @@ See [Contribution Guidelines](#contribution-guidelines)
 * [Klar](https://github.com/klar-run/klar) - React chart components drawn in plain SVG and 12 example dashboards, in light and dark, installable with npm or the shadcn CLI.
 * [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) - Local, open-source dashboard for your own YouTube channel analytics (overview, traffic, retention, audience, comments), captured from YouTube Studio into SQLite. Unofficial.
 * [GitMetrics](https://github.com/JeanExtreme002/GitMetrics) - Local dashboard for your GitHub repositories: stars, traffic, commits, pull requests, reviews, issues and Actions, keeping traffic beyond the 14 days GitHub shows. Runs with `npx @gitmetrics/app`, read-only, no telemetry.
+* [Dashmason](https://github.com/samirmaikap/dashmason) - More than 200 dashboard designs in React and plain CSS (charts, tables, figures, menus, forms), as a skill that Claude Code or Codex builds a page from.
 
 ## Graphite
 
