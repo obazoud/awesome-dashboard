@@ -50,6 +50,7 @@ See [Contribution Guidelines](#contribution-guidelines)
 * [Klar](https://github.com/klar-run/klar) - React chart components drawn in plain SVG and 12 example dashboards, in light and dark, installable with npm or the shadcn CLI.
 * [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) - Local, open-source dashboard for your own YouTube channel analytics (overview, traffic, retention, audience, comments), captured from YouTube Studio into SQLite. Unofficial.
 * [GitMetrics](https://github.com/JeanExtreme002/GitMetrics) - Local dashboard for your GitHub repositories: stars, traffic, commits, pull requests, reviews, issues and Actions, keeping traffic beyond the 14 days GitHub shows. Runs with `npx @gitmetrics/app`, read-only, no telemetry.
+* [Snow UI Admin Starter](https://snow-ui.holakirr.com/?path=/docs/guides-admin-starter--docs) - React dashboard with a filterable orders table, a weekly revenue chart and editable TypeScript source under MIT.
 
 ## Graphite
 
